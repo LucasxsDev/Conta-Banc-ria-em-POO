@@ -17,29 +17,28 @@ O programa permite cadastrar os dados de uma conta e realizar operações básic
 ## Estrutura
 
 ```text
-ex-1/
-├── conta Bancária.py       # Menu e fluxo principal
-└── utils/
-    ├── classes/
-    │   └── dados.py        # Classe Conta
-    └── interface/
-        └── visual.py      # Elementos visuais do terminal
+sources/
+├── main.py              # Menu e fluxo principal
+├── classes/
+│   └── dados.py         # Classe Conta
+└── interface/
+    └── visual.py        # Elementos visuais do terminal
 ```
 
 ## Como executar
 
 É necessário ter Python 3 instalado. O projeto não usa bibliotecas externas.
 
-Abra o terminal na pasta do projeto e execute:
+Abra o terminal na pasta `sources` e execute:
 
 ```bash
-python "conta Bancária.py"
+python main.py
 ```
 
 No Windows, também pode funcionar com:
 
 ```powershell
-py "conta Bancária.py"
+py main.py
 ```
 
 ## Observação
@@ -48,8 +47,7 @@ Os dados da conta ficam apenas na memória enquanto o programa está aberto. Ao 
 
 ## Ideias para evoluir
 
-- Impedir depósitos e saques com valores negativos
-- Verificar se há saldo suficiente para o saque
 - Salvar os dados para reutilizá-los em outra execução
+- corrigir problema no deposito e saque de não reconhecer o numero da conta da conta anterior
 
-Feito como exercício de estudo de Python e POO.
+Feito como exercício de estudo de Python.
