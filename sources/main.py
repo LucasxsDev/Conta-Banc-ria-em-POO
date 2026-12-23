@@ -31,26 +31,25 @@ while True:
         nome = input('\033[33mDigite seu nome\033[m: ')
         while True:
             try:
-                conta = int(input('\033[33mNúmero da conta\033[m: '))
-                while conta < 0:
+                numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
+                while numero_conta < 0:
                     print('\033[31mColoque valores maiores que 0\033[m.')
-                    conta = int(input('\033[33mNúmero da conta\033[m: '))                   
+                    numero_conta = int(input('\033[33mNúmero da conta\033[m: '))                   
                 for v in cadastrados:
-                    while conta == v.numero:
+                    while numero_conta == v.numero:
                         print('\033[31mEsse número já existe\033[m.')
-                        conta = int(input('\033[33mNúmero da conta\033[m: '))
+                        numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
             except ValueError:
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
-        
         while True:
             try:
                 saldo = float(input('\033[33mSaldo atual\033[m: '))
@@ -61,14 +60,14 @@ while True:
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break      
-        pessoa = Conta(nome=nome, numero=conta, saldo=saldo) 
+        pessoa = Conta(nome=nome, numero=numero_conta, saldo=saldo) 
         cadastrados.append(pessoa)
         continue
     
@@ -90,22 +89,20 @@ while True:
         linha()
         while True:
             try:
-
                 numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
-                for v in cadastrados:
-                    while numero_conta != v.numero:
-                        print('\033[31mNúmero não existente\033[m.')
-                        numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
+                while numero_conta not in [v.numero for v in cadastrados]:
+                    print('\033[31mNúmero não existente\033[m.')
+                    numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
                 linha()
             except (ValueError, TypeError):
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
         for v in cadastrados:
@@ -128,29 +125,28 @@ while True:
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
         while True:
             try:
                 numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
-                for v in cadastrados:
-                    while numero_conta != v.numero:
-                        print('\033[31mNúmero não existente\033[m.')
-                        numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
+                while numero_conta not in [v.numero for v in cadastrados]:
+                    print('\033[31mNúmero não existente\033[m.')
+                    numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
             except (ValueError, TypeError):
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
         for v in cadastrados:
@@ -173,29 +169,28 @@ while True:
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
         while True:
             try:
                 numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
-                for v in cadastrados:
-                    while numero_conta != v.numero:
-                        print('\033[31mNúmero não existente\033[m.')
-                        numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
+                while numero_conta not in [v.numero for v in cadastrados]:
+                    print('\033[31mNúmero não existente\033[m.')
+                    numero_conta = int(input('\033[33mNúmero da conta\033[m: '))
             except (ValueError, TypeError):
                 print('\033[31mEscolha uma opção válida\033[m.')
                 continue
             except KeyboardInterrupt:
-                conta = None
+                numero_conta = None
                 break
             else:
                 break
-        if conta == None:
+        if numero_conta == None:
             print('\n\033[31mPrograma interrompido\033[m.')
             break
         for v in cadastrados:
