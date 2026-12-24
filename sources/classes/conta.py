@@ -1,3 +1,12 @@
+#-----------------------------------------------------------------------------------------------------#
+from rich import print
+
+#imports----------------------------------------------------------------------------------------------#
+
+#var--------------------------------------------------------------------------------------------------#
+
+#objects----------------------------------------------------------------------------------------------#
+#-----------------------------------------------------------------------------------------------------#
 class Conta:
     def __init__(self, nome='Usuário', numero=0, saldo=0):
         """
@@ -16,7 +25,7 @@ class Conta:
         if valor > 0:
             self.saldo += valor
         else:
-            print('\033[31mNão é permitido valores menores que 0\033[m.')
+            print('[red]Não é permitido valores menores que 0[/].')
         
     def saque (self, valor):
         """Subtrai `valor` do saldo da conta."""
@@ -24,9 +33,10 @@ class Conta:
             if valor <= self.saldo:
                 self.saldo -= valor
             else:
-                print('\033[31mSaldo insuficiente\033[m.')
+                print('[red]Saldo insuficiente[/].')
         else:
-            print('\033[31mNão é permitido valores menores que 0\033[m.')           
+            print('[red]Não é permitido valores menores que 0[/].')           
         
     def __str__(self):
-        return f'\033[33mConta N° {self.numero}\033[m: \n\033[33mNome\033[m = {self.nome}\n\033[33mSaldo\033[m = R${self.saldo:.2f}'
+        """Mostrar dados da conta do usuário.."""
+        return f'[yellow]Conta N° {self.numero}[/]: \n[yellow]Nome[/] = {self.nome}\n[yellow]Saldo[/] = R$ {self.saldo:.2f}'
