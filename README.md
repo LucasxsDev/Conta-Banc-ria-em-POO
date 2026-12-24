@@ -27,7 +27,7 @@ sources/
 
 ## Como executar
 
-É necessário ter Python 3 instalado. O projeto não usa bibliotecas externas.
+É necessário ter Python 3 e a bibliotéca rich instalada.
 
 Abra o terminal na pasta `sources` e execute:
 
@@ -48,6 +48,5 @@ Os dados da conta ficam apenas na memória enquanto o programa está aberto. Ao 
 ## Ideias para evoluir
 
 - Salvar os dados para reutilizá-los em outra execução
-- corrigir problema no deposito e saque de não reconhecer o numero da conta da conta anterior
 
 Feito como exercício de estudo de Python.
